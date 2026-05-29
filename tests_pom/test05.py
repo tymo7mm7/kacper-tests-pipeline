@@ -1,6 +1,6 @@
 import pytest
 from selenium import webdriver
-from .pages.alerts import AlertsPage
+from pages.alerts import AlertsPage
 from selenium.webdriver.chrome.options import Options
 
 @pytest.fixture

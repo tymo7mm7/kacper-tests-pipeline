@@ -1,6 +1,6 @@
 import pytest
 from selenium import webdriver
-from .pages.dynamic_loading import DynamicLoadingPage
+from pages.dynamic_loading import DynamicLoadingPage
 from selenium.webdriver.chrome.options import Options
 
 

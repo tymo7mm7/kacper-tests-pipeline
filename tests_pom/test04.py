@@ -1,7 +1,7 @@
 import pytest
 import os
 from selenium import webdriver
-from .pages.file_upload import FileUploadPage
+from pages.file_upload import FileUploadPage
 from selenium.webdriver.chrome.options import Options
 
 

@@ -1,6 +1,6 @@
 import pytest
 from selenium import webdriver
-from .pages.add_remove import AddRemoveElementsPage
+from pages.add_remove import AddRemoveElementsPage
 from selenium.webdriver.chrome.options import Options
 
 @pytest.fixture
